@@ -88,6 +88,4 @@ This analysis provides actionable insights for business strategy:
 2. Optimize product mix by promoting high-margin items. 
 3. Apply **region-specific strategies** to maximize profits.
 
-This project demonstrates the ability to **extract insights from SQL data, visualize them professionally, and provide actionable business recommendations**, making it portfolio-ready.
-
----
+This project demonstrates my ability to analyze data using SQL, visualize them professionally, and communicate actionable business insights effectively.
